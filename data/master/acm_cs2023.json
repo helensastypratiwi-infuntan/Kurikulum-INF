@@ -1,0 +1,16 @@
+{
+  "AL": "Algorithms and Complexity",
+  "AR": "Architecture and Organization",
+  "HC": "Human-Computer Interaction",
+  "OS": "Operating Systems",
+  "PD": "Parallel and Distributed Computing",
+  "PL": "Programming Languages",
+  "SF": "Software Fundamentals",
+  "SE": "Software Engineering",
+  "CN": "Computer Networks",
+  "DS": "Discrete Structures",
+  "GV": "Graphics and Visualization",
+  "IM": "Information Management",
+  "IS": "Intelligent Systems",
+  "SP": "Security and Privacy"
+}

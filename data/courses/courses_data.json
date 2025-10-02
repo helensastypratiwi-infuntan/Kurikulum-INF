@@ -1,0 +1,59 @@
+{
+  "mata_kuliah_list": [
+    {
+      "kode": "TIF3001",
+      "nama": "Algoritma dan Pemrograman",
+      "sks": 3,
+      "semester": 1,
+      "tipe": "Teori & Praktikum",
+      "deskripsi": "Mata kuliah dasar tentang algoritma dan pemrograman menggunakan bahasa Python",
+      "dosen_pengampu": ["Dr. Ahmad", "Dr. Sari"],
+      "prasyarat": [],
+      "cpl_relevan": ["CPL-01", "CPL-02"]
+    },
+    {
+      "kode": "TIF3002",
+      "nama": "Struktur Data",
+      "sks": 3,
+      "semester": 2,
+      "tipe": "Teori & Praktikum",
+      "deskripsi": "Mempelajari struktur data dasar dan implementasinya",
+      "dosen_pengampu": ["Prof. Budi"],
+      "prasyarat": ["TIF3001"],
+      "cpl_relevan": ["CPL-01", "CPL-02", "CPL-03"]
+    },
+    {
+      "kode": "TIF3003",
+      "nama": "Basis Data",
+      "sks": 3,
+      "semester": 3,
+      "tipe": "Teori & Praktikum",
+      "deskripsi": "Konsep basis data relasional dan SQL",
+      "dosen_pengampu": ["Dr. Citra"],
+      "prasyarat": ["TIF3001"],
+      "cpl_relevan": ["CPL-02", "CPL-07"]
+    },
+    {
+      "kode": "TIF4001",
+      "nama": "Rekayasa Perangkat Lunak",
+      "sks": 3,
+      "semester": 4,
+      "tipe": "Teori & Project",
+      "deskripsi": "Prinsip dan praktik rekayasa perangkat lunak",
+      "dosen_pengampu": ["Dr. Deni", "Dr. Eka"],
+      "prasyarat": ["TIF3002", "TIF3003"],
+      "cpl_relevan": ["CPL-03", "CPL-04", "CPL-08"]
+    },
+    {
+      "kode": "TIF4002",
+      "nama": "Kecerdasan Artifisial",
+      "sks": 3,
+      "semester": 5,
+      "tipe": "Teori & Praktikum",
+      "deskripsi": "Pengantar kecerdasan artifisial dan machine learning",
+      "dosen_pengampu": ["Prof. Fajar"],
+      "prasyarat": ["TIF3002"],
+      "cpl_relevan": ["CPL-06", "CPL-02"]
+    }
+  ]
+}

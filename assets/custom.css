@@ -1,0 +1,92 @@
+/* Custom CSS for OBE CPMK Builder */
+
+/* Main header styling */
+.main-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Card styling */
+.custom-card {
+    background: white;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid #667eea;
+    margin-bottom: 1rem;
+}
+
+/* Bloom level color coding */
+.bloom-c1 { border-left-color: #FF6B6B; }
+.bloom-c2 { border-left-color: #4ECDC4; }
+.bloom-c3 { border-left-color: #45B7D1; }
+.bloom-c4 { border-left-color: #96CEB4; }
+.bloom-c5 { border-left-color: #FFEAA7; }
+.bloom-c6 { border-left-color: #DDA0DD; }
+
+/* Button styling */
+.stButton > button {
+    border-radius: 8px;
+    border: none;
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Progress bar styling */
+.stProgress > div > div {
+    background: linear-gradient(90deg, #667eea, #764ba2);
+}
+
+/* Metric card styling */
+[data-testid="metric-container"] {
+    background: white;
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Expander styling */
+.streamlit-expanderHeader {
+    font-weight: 600;
+    background: #f8f9fa;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+}
+
+/* Custom badge */
+.badge {
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin: 0.125rem;
+}
+
+.badge-primary { background: #667eea; color: white; }
+.badge-success { background: #4CAF50; color: white; }
+.badge-warning { background: #FF9800; color: white; }
+.badge-danger { background: #f44336; color: white; }
+.badge-info { background: #2196F3; color: white; }
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .main-header {
+        padding: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .custom-card {
+        padding: 1rem;
+    }
+}

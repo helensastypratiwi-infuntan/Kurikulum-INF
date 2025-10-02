@@ -1,0 +1,56 @@
+{
+  "timestamp_created": "2024-01-01T00:00:00",
+  "last_updated": "2024-01-01T00:00:00",
+  "cpmk_list": [
+    {
+      "course_kode": "TIF3003",
+      "course_nama": "Basis Data",
+      "cpmk_text": "Melalui pembelajaran mata kuliah ini, mahasiswa mampu mendefinisikan data",
+      "bloom_level": "C1 (Remembering)",
+      "bloom_code": "C1",
+      "verb": "mendefinisikan",
+      "object": "data",
+      "criteria": "",
+      "cpl_relevan": [
+        "CPL-07",
+        "CPL-01",
+        "CPL-03"
+      ],
+      "acm_ka": [
+        "AL",
+        "DS"
+      ],
+      "semester": 3,
+      "sks": 3,
+      "id": "CPMK-001",
+      "created_at": "2025-10-01T10:24:20.854654",
+      "updated_at": "2025-10-01T10:24:20.854752",
+      "status": "draft"
+    },
+    {
+      "course_kode": "TIF3003",
+      "course_nama": "Basis Data",
+      "cpmk_text": "Melalui pembelajaran mata kuliah ini, mahasiswa mampu menjelaskan data untuk sql",
+      "bloom_level": "C2 (Understanding)",
+      "bloom_code": "C2",
+      "verb": "menjelaskan",
+      "object": "data untuk sql",
+      "criteria": "",
+      "cpl_relevan": [
+        "CPL-07",
+        "CPL-01",
+        "CPL-03"
+      ],
+      "acm_ka": [
+        "AL",
+        "DS"
+      ],
+      "semester": 3,
+      "sks": 3,
+      "id": "CPMK-002",
+      "created_at": "2025-10-01T10:25:41.919932",
+      "updated_at": "2025-10-01T10:25:41.919945",
+      "status": "draft"
+    }
+  ]
+}

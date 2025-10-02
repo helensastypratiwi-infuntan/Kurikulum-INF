@@ -1,0 +1,54 @@
+{
+  "bloom_verbs": {
+    "C1 (Remembering)": ["menyebutkan", "mendefinisikan", "mengidentifikasi", "mendaftar", "menunjukkan", "menguraikan", "menamai", "mengurutkan"],
+    "C2 (Understanding)": ["menjelaskan", "menginterpretasikan", "membedakan", "meringkas", "memberi contoh", "mengklasifikasikan", "menerangkan", "mengparafrase"],
+    "C3 (Applying)": ["menerapkan", "menggunakan", "mendemonstrasikan", "mengoperasikan", "menghitung", "mengimplementasikan", "mengeksekusi", "menyelesaikan"],
+    "C4 (Analyzing)": ["menganalisis", "membandingkan", "mengkategorikan", "mengorganisir", "menguji", "membedah", "mengintegrasikan", "menstrukturkan"],
+    "C5 (Evaluating)": ["mengevaluasi", "menilai", "mengkritik", "mempertahankan", "menjustifikasi", "merekomendasikan", "menilai", "membandingkan"],
+    "C6 (Creating)": ["merancang", "menciptakan", "mengembangkan", "merumuskan", "merencanakan", "menghasilkan", "menyusun", "membangun"]
+  },
+  "acm_knowledge_areas": {
+    "AL": "Algorithms and Complexity",
+    "AR": "Architecture and Organization",
+    "HC": "Human-Computer Interaction",
+    "OS": "Operating Systems",
+    "PD": "Parallel and Distributed Computing",
+    "PL": "Programming Languages",
+    "SF": "Software Fundamentals",
+    "SE": "Software Engineering",
+    "CN": "Computer Networks",
+    "DS": "Discrete Structures",
+    "GV": "Graphics and Visualization",
+    "IM": "Information Management",
+    "IS": "Intelligent Systems",
+    "SP": "Security and Privacy"
+  },
+  "learning_methods": [
+    "Ceramah Interaktif",
+    "Diskusi Kelompok", 
+    "Studi Kasus",
+    "Project-Based Learning",
+    "Problem-Based Learning",
+    "Cooperative Learning",
+    "E-Learning",
+    "Simulasi",
+    "Demonstrasi",
+    "Tutorial",
+    "Praktikum",
+    "Peer Teaching"
+  ],
+  "assessment_methods": [
+    "Quiz",
+    "Tugas Individu",
+    "Tugas Kelompok", 
+    "Project",
+    "Presentasi",
+    "Portofolio",
+    "Ujian Tengah Semester",
+    "Ujian Akhir Semester",
+    "Partisipasi Kelas",
+    "Laporan Praktikum",
+    "Critical Review",
+    "Self Assessment"
+  ]
+}

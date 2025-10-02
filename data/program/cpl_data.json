@@ -1,0 +1,55 @@
+{
+  "program_studi": "Teknik Informatika",
+  "akreditasi": "A",
+  "tahun_berlaku": "2024",
+  "cpl_list": [
+    {
+      "kode": "CPL-01",
+      "deskripsi": "Menunjukkan sikap profesional, mandiri, jujur, bertanggung jawab, dan beretika dalam penerapan di bidang informatika",
+      "kategori": "Sikap",
+      "level_bloom": "C3"
+    },
+    {
+      "kode": "CPL-02",
+      "deskripsi": "Menunjukkan kepedulian terhadap isu sosial, budaya, lingkungan, serta menjunjung tinggi nilai-nilai lokal dan prinsip keberlanjutan dalam pengembangan solusi teknologi",
+      "kategori": "Sikap",
+      "level_bloom": "C4"
+    },
+    {
+      "kode": "CPL-03",
+      "deskripsi": "Menguasai konsep teoritis bidang pengetahuan Ilmu Komputer/Informatika dalam mendesain dan mensimulasikan aplikasi teknologi multi-platform yang relevan dengan kebutuhan industri dan masyarakat",
+      "kategori": "Pengetahuan",
+      "level_bloom": "C6"
+    },
+    {
+      "kode": "CPL-04",
+      "deskripsi": "Memiliki kompetensi untuk menganalisis persoalan komputasi yang kompleks untuk mengidentifikasi solusi pengelolaan proyek teknologi bidang informatika/ilmu komputer dengan mempertimbangkan wawasan perkembangan ilmu transdisiplin",
+      "kategori": "Pengetahuan",
+      "level_bloom": "C3"
+    },
+    {
+      "kode": "CPL-05",
+      "deskripsi": "Memahami tanggung jawab profesional dan etika dalam praktik rekayasa perangkat lunak",
+      "kategori": "Sikap",
+      "level_bloom": "C2"
+    },
+    {
+      "kode": "CPL-06",
+      "deskripsi": "Mampu menerapkan konsep kecerdasan artifisial dalam penyelesaian masalah",
+      "kategori": "Pengetahuan",
+      "level_bloom": "C3"
+    },
+    {
+      "kode": "CPL-07",
+      "deskripsi": "Mampu menganalisis dan merancang basis data untuk sistem informasi",
+      "kategori": "Keterampilan",
+      "level_bloom": "C4"
+    },
+    {
+      "kode": "CPL-08",
+      "deskripsi": "Mampu mengevaluasi keamanan sistem informasi dan memberikan rekomendasi perbaikan",
+      "kategori": "Keterampilan",
+      "level_bloom": "C5"
+    }
+  ]
+}
